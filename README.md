@@ -39,7 +39,7 @@ Typical flow:
 
 ---
 
-## 🚀 Usage (high level)
+## Usage (high level)
 
 You provide:
 - A **mapping** file to tie your input columns to canonical field IDs
